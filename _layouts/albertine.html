@@ -38,9 +38,10 @@ It is threatened by habitat loss.
              class="profile-photo">
         <div class="profile-name">{{ site.data.personal.name }}</div>
         <div class="profile-affiliation">
-          {{ site.data.personal.label }}<br>
-          {{ site.data.personal.department }}, {{ site.data.personal.institution }}<br>
-          {{ site.data.personal.mailing_address | replace:'\n','<br>' }}
+          {{ site.data.personal.label }}
+          {% if site.data.personal.mailing_address %}
+            <br>{{ site.data.personal.mailing_address | replace:'\n','<br>' }}
+          {% endif %}
         </div>
       </section>
       <section class="col-md-8 col-md-pull-4">
@@ -98,12 +99,14 @@ It is threatened by habitat loss.
 
         {% for publication in site.data.publications %}
           <div class="publication">
-            <a class="pub-title" href="{{ publication.pdf }}">
+            <a class="pub-title" href="{{ publication.pdf | default: publication.url }}">
               {{ publication.title }}
             </a>
+            {% if publication.authors %}
             <div class="pub-authors">
               {{ publication.authors | replace:'Zhaoting Li', "<b>Zhaoting Li</b>"}}
             </div>
+            {% endif %}
             <div class="pub-venue">
             {% case publication.type %}
               {% when 'conference' %}
@@ -117,6 +120,7 @@ It is threatened by habitat loss.
               {% when 'magazine' %}
                 {{ publication.magazine }}{% if publication.volume %}, {{ publication.volume }}{% if publication.issue %}({{ publication.issue }}){% endif %}{% endif %}{% if publication.pages %}, {{ publication.pages }}{% endif %}, {{ publication.year }}
             {% endcase %}
+            {% if publication.status %} &middot; {{ publication.status }}{% endif %}
             </div>
             {% if publication.links %}
               <div class="pub-links">
@@ -160,9 +164,13 @@ It is threatened by habitat loss.
       <div class="row">
         <div class="col-sm-4 project-media">
           {% if project.video %}
+            {% if project.video_compact %}<div class="project-video-frame">{% endif %}
             <video src="{{ site.baseurl }}{{ project.video }}"
+                   {% if project.video_controls %}poster="{{ site.baseurl }}{{ project.image }}" controls{% endif %}
+                   aria-label="{{ project.name | escape }}"
                    class="autoplay-in-view"
                    autoplay muted loop playsinline preload="metadata"></video>
+            {% if project.video_compact %}</div>{% endif %}
           {% else %}
             <img src="{{ site.baseurl }}{{ project.image }}"
                  alt="{{ project.name }}">

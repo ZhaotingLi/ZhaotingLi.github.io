@@ -1,4 +1,20 @@
 -
+  name: 'Old Experience, New Lessons: Relabeling Autonomous Robot Rollouts in Interactive Imitation Learning'
+  description: >
+    * Proposed Set-valued Relabeling of Autonomous experience (SeRA), which revisits autonomous robot rollouts with later policy checkpoints and filters relabels using agreement across checkpoints.
+
+    * Trained an action-chunking diffusion policy on desired action sets around accepted relabels, combining them with available human corrections through a step-masked denoising loss.
+
+    * Improved performance across five simulated manipulation tasks and achieved 80% success on real-robot tomato picking, compared with 40% for SDP, using the same human feedback and training budget.
+
+  image: /img/sera_tomato_picking.jpg
+  video: /video/sera_tomato_picking.mp4
+  video_controls: true
+  video_compact: true
+  abstract: >
+    PhD research at TU Delft [[arXiv](https://arxiv.org/abs/2611.24273)] [[project page](https://sera-webpage.github.io/)]
+  url: https://sera-webpage.github.io/
+-
   name: 'Set-Supervised Diffusion Policy: Learning Action-Chunking Diffusion through Corrections'
   time:
   description: >
@@ -26,7 +42,7 @@
   image: /img/clic_overview.jpg
   video: /video/clic_converge.mp4
   abstract: >
-    PhD research at TU Delft [[arXiv](https://arxiv.org/abs/2502.07645)] [[code](https://github.com/clic-webpage/CLIC)]
+    PhD research at TU Delft, accepted at The International Journal of Robotics Research (IJRR) [[arXiv](https://arxiv.org/abs/2502.07645)] [[code](https://github.com/clic-webpage/CLIC)]
   url: https://clic-webpage.github.io/
 -
   name: 'CARE: Contact Aware and Reactive Estimator for Contact-Rich Motion Planning'
@@ -40,8 +56,10 @@
 
     * Extended the BiTRRT sampling-based planner to be contact-aware, and validated the framework on a Franka robot in a setup inspired by the Amazon stowing task.
 
-  image: /img/contact-aware-control-demo.png
-  video: /video/care_contact.mp4
+  image: /img/care_contact_stacked.jpg
+  video: /video/care_contact_stacked.mp4
+  video_controls: true
+  video_compact: true
   abstract: >
     MSc thesis in Computational Robotics Lab (CRL), ETH Zurich; RSS 2023 workshop paper [[paper](https://arxiv.org/abs/2308.04323)] [[video](https://youtu.be/2WeYytauhNg)]
   url:  research_crl_contact
@@ -56,38 +74,11 @@
     * Tested the effectiveness of the proposed force filtering method with the admittance control framework.
 
   image: /img/rsl_HRCC_overview.png
+  video: /video/RSL_collaborative_carrying.mp4
+  video_controls: true
   abstract: >
      Semester project in Robotic Systems Lab (RSL), ETH Zurich [[Report](https://drive.google.com/file/d/169OLYRjhD3g-8cr3lPWS1mzWGUkF9fjj/view?usp=sharing)]
   url:  research_rsl_human_robot_HRCC
--
-  name: 'Learning Multi-Robot Exploration Strategy with Adaptive-QMIX algorithm'
-  time: 2021.10 - 2022.02
-  description: >
-    * Developed the simulation environment for multi-robot exploration.
-
-    * Proposed the adaptive-QMIX method, which adapts to a varying total number of robots.
-
-    * Applied the proposed algorithm to the multi-robot exploration problem.
-
-  image: /img/muti-expo.png
-  abstract: >
-     Based on the robot exploration project
-  url: research_muti_robot_exploratiion
--
-  name: 'Deep Learning for Autonomous Driving: Multi-task learning and 3D object detection'
-  time: 2022.04 - 2022.07
-  description: >
-    * Trained neural networks based on three types of multi-task learning frameworks, and compared the effects of different hyperparameters
-    and structures.
-
-    * Proposed an adaptive weight tuning method that dynamically adjusts the weight of each task's loss during training.
-
-    * Trained the baseline proposal refinement network, and proposed several methods to improve its performance.
-
-  image: /img/DLAD_overview.png
-  abstract: >
-    Course project of Deep Learning for Autonomous Driving, ETH Zurich
-  url: research_DLAD
 -
   name: 'Learning Robot Exploration Strategy with Deep Reinforcement Learning'
   time: 2020.10 - 2021.07

@@ -1,4 +1,17 @@
 -
+  type: preprint
+  title: "Old Experience, New Lessons: Relabeling Autonomous Robot Rollouts in Interactive Imitation Learning"
+  authors: Zhaoting Li, Cosimo Della Santina, Jens Kober
+  venue: arXiv preprint arXiv:2611.24273
+  year: 2026
+  pdf: https://arxiv.org/abs/2611.24273
+  url: https://sera-webpage.github.io/
+  links:
+    - name: arXiv
+      url: https://arxiv.org/abs/2611.24273
+    - name: Project page
+      url: https://sera-webpage.github.io/
+-
   type: conference
   title: "Set-Supervised Diffusion Policy: Learning Action-Chunking Diffusion through Corrections"
   authors: Zhaoting Li, Gang Chen, Javier Alonso-Mora, Cosimo Della Santina, Jens Kober
@@ -16,11 +29,12 @@
     - name: Code
       url: https://github.com/ZhaotingLi/Set_Supervised_DP
 -
-  type: preprint
+  type: journal
   title: "From Action Labels to Sets: Rethinking Action Supervision for Imitation Learning from Corrective Feedback"
   authors: Zhaoting Li, Rodrigo Pérez-Dattari, Robert Babuska, Cosimo Della Santina, Jens Kober
-  venue: arXiv preprint arXiv:2502.07645
-  year: 2025
+  journal: The International Journal of Robotics Research (IJRR)
+  status: Accepted
+  year: 2026
   pdf: https://arxiv.org/abs/2502.07645
   url: https://clic-webpage.github.io/
   links:
